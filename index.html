@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Senarai semak Balik Kampung - Pastikan semua barang penting dibawa pulang untuk Raya!">
+    <title>🏠 Senarai Balik Kampung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decorative elements -->
+    <div class="bg-decoration">
+        <div class="ketupat ketupat-1">🪔</div>
+        <div class="ketupat ketupat-2">✨</div>
+        <div class="ketupat ketupat-3">🌙</div>
+        <div class="ketupat ketupat-4">⭐</div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="header-glow"></div>
+            <h1 class="title">🏠 Senarai Balik Kampung</h1>
+            <p class="subtitle">Pastikan semua barang penting ada sebelum berlepas! ✨</p>
+            
+            <!-- Progress Bar -->
+            <div class="progress-section">
+                <div class="progress-stats">
+                    <span class="progress-text" id="progressText">0 / 0 siap</span>
+                    <span class="progress-percent" id="progressPercent">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- Search -->
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" class="search-input" placeholder="Cari barang...">
+                <button class="search-clear" id="searchClear" title="Clear search">✕</button>
+            </div>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="btn btn-check-all" id="checkAll" title="Tandakan semua">✅ Tandakan Semua</button>
+            <button class="btn btn-uncheck-all" id="uncheckAll" title="Nyahtandakan semua">❌ Nyahtanda Semua</button>
+            <button class="btn btn-reset" id="resetBtn" title="Reset semua">🔄 Reset</button>
+        </div>
+
+        <!-- Checklist Categories -->
+        <main class="checklist-main" id="checklistMain">
+            <!-- Baby Alia -->
+            <section class="category" data-category="baby-alia">
+                <div class="category-header" data-toggle="baby-alia">
+                    <div class="category-title-group">
+                        <span class="category-icon">👶</span>
+                        <h2 class="category-title">Baby Alia</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-baby-alia">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-baby-alia">
+                    <label class="checklist-item"><input type="checkbox" data-key="sterilizer-botol"><span class="checkmark"></span><span class="item-text">Sterilizer botol</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tilam-alia"><span class="checkmark"></span><span class="item-text">Tilam Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="baby-cot"><span class="checkmark"></span><span class="item-text">Baby cot</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="susu-alia"><span class="checkmark"></span><span class="item-text">Susu Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="pampers"><span class="checkmark"></span><span class="item-text">Pampers</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sabun-mandi-alia"><span class="checkmark"></span><span class="item-text">Sabun mandi Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tub-mandi-alia"><span class="checkmark"></span><span class="item-text">Tub mandi Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bantal-mainan-alia"><span class="checkmark"></span><span class="item-text">Bantal dan mainan Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="carseat"><span class="checkmark"></span><span class="item-text">Carseat</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="stroller"><span class="checkmark"></span><span class="item-text">Stroller</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="walker-alia"><span class="checkmark"></span><span class="item-text">Walker Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bantal-kepala-alia"><span class="checkmark"></span><span class="item-text">Bantal kepala Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="karpet-alia"><span class="checkmark"></span><span class="item-text">Karpet Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="pagar-tilam"><span class="checkmark"></span><span class="item-text">Pagar tilam</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kipas-alia"><span class="checkmark"></span><span class="item-text">Kipas Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="selimut-alia"><span class="checkmark"></span><span class="item-text">Selimut Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="beg-alia"><span class="checkmark"></span><span class="item-text">Beg Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="mask-alia"><span class="checkmark"></span><span class="item-text">Mask Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kasut-selipar-alia"><span class="checkmark"></span><span class="item-text">Kasut selipar Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="rambut-alia"><span class="checkmark"></span><span class="item-text">Rambut Alia (accessories)</span></label>
+                </div>
+            </section>
+
+            <!-- Baby Alia - Feeding -->
+            <section class="category" data-category="feeding">
+                <div class="category-header" data-toggle="feeding">
+                    <div class="category-title-group">
+                        <span class="category-icon">🍼</span>
+                        <h2 class="category-title">Makanan & Suapan Alia</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-feeding">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-feeding">
+                    <label class="checklist-item"><input type="checkbox" data-key="botol-air-suam-susu"><span class="checkmark"></span><span class="item-text">Botol air dan air suam untuk bancuh susu</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="berus-cuci-botol"><span class="checkmark"></span><span class="item-text">Berus cuci botol</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sabun-cuci-botol"><span class="checkmark"></span><span class="item-text">Sabun cuci botol</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="puting-alia"><span class="checkmark"></span><span class="item-text">Puting Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="pencuci-lidah-alia"><span class="checkmark"></span><span class="item-text">Pencuci lidah Alia / berus gigi</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="botol-air-alia"><span class="checkmark"></span><span class="item-text">Botol air Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="meja-makan-alia"><span class="checkmark"></span><span class="item-text">Meja makan Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sudu-alia"><span class="checkmark"></span><span class="item-text">Sudu-sudu Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="apron-alia"><span class="checkmark"></span><span class="item-text">Apron Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="biskut-rusk-alia"><span class="checkmark"></span><span class="item-text">Biskut Rusk Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="oat-alia"><span class="checkmark"></span><span class="item-text">Oat Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="only-organik"><span class="checkmark"></span><span class="item-text">Only Organik</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="makanan-alia-bubur"><span class="checkmark"></span><span class="item-text">Makanan Alia — Bubur Ayam MB</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="makanan-aleia"><span class="checkmark"></span><span class="item-text">Makanan Aleia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kek-alia"><span class="checkmark"></span><span class="item-text">Kek Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="cool-box-buah-naga"><span class="checkmark"></span><span class="item-text">Cool box, bubuh buah naga</span></label>
+                </div>
+            </section>
+
+            <!-- Baby Alia - Laundry -->
+            <section class="category" data-category="laundry">
+                <div class="category-header" data-toggle="laundry">
+                    <div class="category-title-group">
+                        <span class="category-icon">🧺</span>
+                        <h2 class="category-title">Dobi & Cucian Alia</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-laundry">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-laundry">
+                    <label class="checklist-item"><input type="checkbox" data-key="sabun-baju-aliah"><span class="checkmark"></span><span class="item-text">Sabun baju Aliah</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="baldi"><span class="checkmark"></span><span class="item-text">Baldi</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="jaring-laundry"><span class="checkmark"></span><span class="item-text">Jaring laundry</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bakul-laundry"><span class="checkmark"></span><span class="item-text">Bakul laundry</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="penyidai-baju-alia"><span class="checkmark"></span><span class="item-text">Penyidai baju Alia</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tuala-alia"><span class="checkmark"></span><span class="item-text">Tuala Alia</span></label>
+                </div>
+            </section>
+
+            <!-- Clothing & Raya -->
+            <section class="category" data-category="clothing">
+                <div class="category-header" data-toggle="clothing">
+                    <div class="category-title-group">
+                        <span class="category-icon">👔</span>
+                        <h2 class="category-title">Pakaian & Raya</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-clothing">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-clothing">
+                    <label class="checklist-item"><input type="checkbox" data-key="baju"><span class="checkmark"></span><span class="item-text">Baju</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="seluar"><span class="checkmark"></span><span class="item-text">Seluar</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="seluar-pendek"><span class="checkmark"></span><span class="item-text">Seluar pendek</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="baju-raya"><span class="checkmark"></span><span class="item-text">Baju Raya</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="butang-baju-raya" checked><span class="checkmark"></span><span class="item-text">Butang baju Raya</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="songkok"><span class="checkmark"></span><span class="item-text">Songkok</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kasut-stoking"><span class="checkmark"></span><span class="item-text">Kasut, stoking</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kasut-raya"><span class="checkmark"></span><span class="item-text">Kasut Raya</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tali-pinggang"><span class="checkmark"></span><span class="item-text">Tali pinggang</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kerongsang"><span class="checkmark"></span><span class="item-text">Kerongsang</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sejadah"><span class="checkmark"></span><span class="item-text">Sejadah</span></label>
+                </div>
+            </section>
+
+            <!-- Toiletries & Personal Care -->
+            <section class="category" data-category="toiletries">
+                <div class="category-header" data-toggle="toiletries">
+                    <div class="category-title-group">
+                        <span class="category-icon">🧴</span>
+                        <h2 class="category-title">Penjagaan Diri</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-toiletries">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-toiletries">
+                    <label class="checklist-item"><input type="checkbox" data-key="shave"><span class="checkmark"></span><span class="item-text">Shave</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="berus-gigi"><span class="checkmark"></span><span class="item-text">Berus gigi</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tuala"><span class="checkmark"></span><span class="item-text">Tuala</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="minyak-rambut"><span class="checkmark"></span><span class="item-text">Minyak rambut</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sikat-rambut"><span class="checkmark"></span><span class="item-text">Sikat rambut</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="tisu-basah"><span class="checkmark"></span><span class="item-text">Tisu basah</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="minyak-telon"><span class="checkmark"></span><span class="item-text">Minyak telon / Yu Yee</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="krim-punggung"><span class="checkmark"></span><span class="item-text">Krim punggung</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="eye-shadow"><span class="checkmark"></span><span class="item-text">Eye shadow</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="vaselin-bulu-mata"><span class="checkmark"></span><span class="item-text">Vaselin bulu mata</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="hair-dryer"><span class="checkmark"></span><span class="item-text">Hair dryer</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="iron-baju"><span class="checkmark"></span><span class="item-text">Iron baju</span></label>
+                </div>
+            </section>
+
+            <!-- Health & Medicine -->
+            <section class="category" data-category="health">
+                <div class="category-header" data-toggle="health">
+                    <div class="category-title-group">
+                        <span class="category-icon">💊</span>
+                        <h2 class="category-title">Kesihatan & Ubat</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-health">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-health">
+                    <label class="checklist-item"><input type="checkbox" data-key="ubat"><span class="checkmark"></span><span class="item-text">Ubat — Piriton, Nebulizer, Ubat demam Alia, Turbuhaler, Ubat sembelit</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="termometer"><span class="checkmark"></span><span class="item-text">Termometer</span></label>
+                </div>
+            </section>
+
+            <!-- Electronics & Documents -->
+            <section class="category" data-category="electronics">
+                <div class="category-header" data-toggle="electronics">
+                    <div class="category-title-group">
+                        <span class="category-icon">💻</span>
+                        <h2 class="category-title">Elektronik & Dokumen</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-electronics">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-electronics">
+                    <label class="checklist-item"><input type="checkbox" data-key="charger"><span class="checkmark"></span><span class="item-text">Charger</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="extension"><span class="checkmark"></span><span class="item-text">Extension</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="laptop"><span class="checkmark"></span><span class="item-text">Laptop</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="laptop-hang"><span class="checkmark"></span><span class="item-text">Laptop hang (stand)</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="ipad"><span class="checkmark"></span><span class="item-text">iPad</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sijil-diploma-farmasi"><span class="checkmark"></span><span class="item-text">Sijil Diploma Farmasi</span></label>
+                </div>
+            </section>
+
+            <!-- Travel & Household -->
+            <section class="category" data-category="travel">
+                <div class="category-header" data-toggle="travel">
+                    <div class="category-title-group">
+                        <span class="category-icon">🚗</span>
+                        <h2 class="category-title">Perjalanan & Rumah</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-travel">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-travel">
+                    <label class="checklist-item"><input type="checkbox" data-key="toto"><span class="checkmark"></span><span class="item-text">Toto</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="selimut-2"><span class="checkmark"></span><span class="item-text">Selimut ×2</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bantal"><span class="checkmark"></span><span class="item-text">Bantal</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bantal-tengkuk"><span class="checkmark"></span><span class="item-text">Bantal tengkuk</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="topup-tng"><span class="checkmark"></span><span class="item-text">Topup Touch 'n Go</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="surat-khabar"><span class="checkmark"></span><span class="item-text">Surat khabar</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="ice-box" checked><span class="checkmark"></span><span class="item-text">Ice box</span></label>
+                </div>
+            </section>
+
+            <!-- Tasks Before Leaving -->
+            <section class="category" data-category="tasks">
+                <div class="category-header" data-toggle="tasks">
+                    <div class="category-title-group">
+                        <span class="category-icon">📋</span>
+                        <h2 class="category-title">Tugasan Sebelum Berlepas</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-tasks">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-tasks">
+                    <label class="checklist-item"><input type="checkbox" data-key="angkat-kain-lap"><span class="checkmark"></span><span class="item-text">Angkat kain lap kaki</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="buang-sampah"><span class="checkmark"></span><span class="item-text">Buang sampah</span></label>
+                </div>
+            </section>
+
+            <!-- Raya Specials -->
+            <section class="category" data-category="raya">
+                <div class="category-header" data-toggle="raya">
+                    <div class="category-title-group">
+                        <span class="category-icon">🎆</span>
+                        <h2 class="category-title">Raya Specials</h2>
+                    </div>
+                    <div class="category-meta">
+                        <span class="category-progress" id="progress-raya">0/0</span>
+                        <span class="category-chevron">▾</span>
+                    </div>
+                </div>
+                <div class="category-items" id="items-raya">
+                    <label class="checklist-item"><input type="checkbox" data-key="sampul-raya"><span class="checkmark"></span><span class="item-text">Sampul Raya</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="bunga-api-mercun"><span class="checkmark"></span><span class="item-text">Bunga api — Mercun 49 das</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="kuih-raya"><span class="checkmark"></span><span class="item-text">Kuih Raya</span></label>
+                    <label class="checklist-item"><input type="checkbox" data-key="sambal-mak"><span class="checkmark"></span><span class="item-text">Mintak sambal mak</span></label>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Selamat Hari Raya Aidilfitri 🌙✨</p>
+            <p class="footer-sub">Maaf Zahir & Batin</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
